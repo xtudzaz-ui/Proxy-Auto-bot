@@ -1,0 +1,14 @@
+[Unit]
+Description=Telegram Proxy Bot Daemon (PHP)
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/var/www/html/path-to-bot-folder
+ExecStart=/usr/bin/php /var/www/html/path-to-bot-folder/daemon.php
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
