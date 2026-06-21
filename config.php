@@ -1,7 +1,7 @@
 <?php
 // Developed By necogangteam.tech
 return [
-    'BOT_TOKEN' => 'REPLACE_WITH_YOUR_BOT_TOKEN',
+    'BOT_TOKEN' => '8889125103:AAE-o8sjdhcxZ0rPBdK3npQyCoLa4S3yuKM',
     'TMP_DIR' => __DIR__ . '/tmp',
     'PROXY_NEW' => __DIR__ . '/tmp/proxy_moi.txt',    // proxies freshly fetched (timproxy)
     'KHOPROXY' => __DIR__ . '/tmp/khoproxy.txt',     // repository of live proxies (kho)
@@ -17,6 +17,6 @@ return [
     // --- ADMIN CONFIG ---
     // Thay số bên dưới bằng Telegram user id (số) của admin.
     // Bạn có thể để nhiều admin: [111111111,222222222]
-    'ADMINS' => [123456789],
+    'ADMINS' => [8513151854],
 ];
 ?>
